@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Applications\Applications Types\frmEditApplicationType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Applications Types\FrmShowListTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\controlles\ctrlApplicationBasicInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Applications\International Licesnse Applications\frmListInternationalLicesnseApplications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\International Licesnse Applications\frmNewInternationalLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Local Driver Licenses\ctrlDrivingLicenseApplicationInf.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Applications\Local Driver Licenses\frmAddUpdateLocalDrivingLicesnseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Local Driver Licenses\frmListLocalDrivingLicesnseApplications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Local Driver Licenses\frmLocalDrivingLicenseApplicationInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Releases DetainedL icenses\frmListDetainedLicenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Releases DetainedL icenses\frmReleaseDetainedLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Renew\frmRenewLocalDrivingLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Applications\Replace Lost Or Damaged\frmReplaceLostOrDamagedLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Driveres\frmListDrivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="linceses\controlles\ctrlDriverLicenses.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="linceses\Detain lincesnse\frmDetainLicenseApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="linceses\International Licenses\Controlle\ctrlDriverInternationalLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="linceses\International Licenses\frmShowInternationalLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="linceses\Local Lincese\Controlles\ctrlDriverLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="linceses\Local Lincese\frmIssueDriverLicenseFirstTime.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="linceses\Local Lincese\frmShowLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="linceses\Local Lincese\frmShowPersonLicenseHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainFrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Loggin\FrmLoggin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="People\Controlles\PeopleUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="People\frmAddUpdatePeople.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="People\FrmFindPersone.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="People\FrmShowListPepole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="People\ShowInfoPerson.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\controlles\ctrlSecheduledTest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Test\controlles\ctrlSecheduleTest.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Test\frmListTestAppointments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\frmScheduleTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\frmTakeTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\Test Types\FrmEditeTestTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Test\Test Types\FrmShowListTestTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UserControlLogin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\controlles\UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\controlles\UserControlWithFillter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="User\FormShowDetaliescs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="User\FrmAddUpdateUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="User\FrmConfirmPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="User\FrmShowListUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="User\FrmShowPersonDetailescs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

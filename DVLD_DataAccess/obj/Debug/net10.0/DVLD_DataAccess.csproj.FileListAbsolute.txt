@@ -1,0 +1,13 @@
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\bin\Debug\net10.0\DVLD_DataAccess.deps.json
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\bin\Debug\net10.0\DVLD_DataAccess.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\bin\Debug\net10.0\DVLD_DataAccess.pdb
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.AssemblyInfoInputs.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.AssemblyInfo.cs
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\refint\DVLD_DataAccess.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_DataAccess.pdb
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\ref\DVLD_DataAccess.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_DataAccess\obj\Debug\net10.0\DVLD_Dat.AAF49C98.Up2Date

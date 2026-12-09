@@ -1,0 +1,15 @@
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\bin\Debug\net10.0\DVLD_Bussiness.deps.json
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\bin\Debug\net10.0\DVLD_Bussiness.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\bin\Debug\net10.0\DVLD_Bussiness.pdb
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\bin\Debug\net10.0\DVLD_DataAccess.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\bin\Debug\net10.0\DVLD_DataAccess.pdb
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.csproj.AssemblyReference.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.AssemblyInfoInputs.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.AssemblyInfo.cs
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.csproj.CoreCompileInputs.cache
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bus.6EA8CBEC.Up2Date
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\refint\DVLD_Bussiness.dll
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\DVLD_Bussiness.pdb
+C:\Users\pc9\source\repos\DVLD\DVLD_Bussiness\obj\Debug\net10.0\ref\DVLD_Bussiness.dll
